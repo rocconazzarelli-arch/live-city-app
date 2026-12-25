@@ -22,10 +22,10 @@ A 3D map of Milan that shows where people gather, hour by hour.
 
 ## How it works
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/how-dark.svg"><img src="docs/how-light.svg" alt="Four places of Milan with their crowd over the day; at 19:00 each spreads its crowd on a grid, the grid is smoothed and coloured, then the hours pass and the busy areas move across the city" width="100%"></picture>
+
 - **The crowd comes from the real app.** The demo runs the same engine as [Live City](https://github.com/rocconazzarelli-arch/Live-City), the iPhone app,
   compiled for the browser. It runs in a Web Worker, so the map stays smooth while the next hour is computed.
-- **The heat map follows the streets.** The field is computed on a fine grid, blurred, and drawn with soft levels, as in
-  the app.
 - **The map** is drawn by [MapLibre GL JS](https://maplibre.org) with a style made for this demo, on
   [OpenFreeMap](https://openfreemap.org) tiles and © [OpenStreetMap](https://www.openstreetmap.org/copyright) data. The iPhone app
   uses Apple Maps instead, so the two look alike but are not identical.
